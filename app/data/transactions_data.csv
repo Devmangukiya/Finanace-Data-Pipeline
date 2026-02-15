@@ -1,0 +1,201 @@
+transaction_id,account_id,amount,currency,merchant,category,transaction_timestamp
+tx_100001,acc_1,-1500,INR,Amazon,Shopping,2025-12-20 09:15:00
+tx_100002,acc_2,-2200,INR,Flipkart,Shopping,2025-12-20 11:30:00
+tx_100003,acc_3,-450,INR,Zomato,Food,2025-12-20 13:45:00
+tx_100004,acc_1,-600,INR,Swiggy,Food,2025-12-20 15:00:00
+tx_100005,acc_2,-350,INR,Uber,Transport,2025-12-20 18:20:00
+tx_100006,acc_3,-300,INR,Ola,Transport,2025-12-20 20:10:00
+tx_100007,acc_1,-2500,INR,BigBasket,Shopping,2025-12-20 10:05:00
+tx_100008,acc_2,50000,INR,Salary,Income,2025-12-20 12:40:00
+tx_100009,acc_3,-8000,INR,Rent,Housing,2025-12-20 16:55:00
+tx_100010,acc_1,-1200,INR,Electricity Bill,Utilities,2025-12-20 21:25:00
+tx_100011,acc_2,-1501,INR,Amazon,Shopping,2025-12-23 09:15:00
+tx_100012,acc_3,-2201,INR,Flipkart,Shopping,2025-12-23 11:30:00
+tx_100013,acc_1,-451,INR,Zomato,Food,2025-12-23 13:45:00
+tx_100014,acc_2,-601,INR,Swiggy,Food,2025-12-23 15:00:00
+tx_100015,acc_3,-351,INR,Uber,Transport,2025-12-23 18:20:00
+tx_100016,acc_1,-301,INR,Ola,Transport,2025-12-23 20:10:00
+tx_100017,acc_2,-2501,INR,BigBasket,Shopping,2025-12-23 10:05:00
+tx_100018,acc_3,50100,INR,Salary,Income,2025-12-23 12:40:00
+tx_100019,acc_1,-8001,INR,Rent,Housing,2025-12-23 16:55:00
+tx_100020,acc_2,-1201,INR,Electricity Bill,Utilities,2025-12-23 21:25:00
+tx_100021,acc_3,-1502,INR,Amazon,Shopping,2025-12-27 09:15:00
+tx_100022,acc_1,-2202,INR,Flipkart,Shopping,2025-12-27 11:30:00
+tx_100023,acc_2,-452,INR,Zomato,Food,2025-12-27 13:45:00
+tx_100024,acc_3,-602,INR,Swiggy,Food,2025-12-27 15:00:00
+tx_100025,acc_1,-352,INR,Uber,Transport,2025-12-27 18:20:00
+tx_100026,acc_2,-302,INR,Ola,Transport,2025-12-27 20:10:00
+tx_100027,acc_3,-2502,INR,BigBasket,Shopping,2025-12-27 10:05:00
+tx_100028,acc_1,50200,INR,Salary,Income,2025-12-27 12:40:00
+tx_100029,acc_2,-8002,INR,Rent,Housing,2025-12-27 16:55:00
+tx_100030,acc_3,-1202,INR,Electricity Bill,Utilities,2025-12-27 21:25:00
+tx_100031,acc_1,-1503,INR,Amazon,Shopping,2025-12-30 09:15:00
+tx_100032,acc_2,-2203,INR,Flipkart,Shopping,2025-12-30 11:30:00
+tx_100033,acc_3,-453,INR,Zomato,Food,2025-12-30 13:45:00
+tx_100034,acc_1,-603,INR,Swiggy,Food,2025-12-30 15:00:00
+tx_100035,acc_2,-353,INR,Uber,Transport,2025-12-30 18:20:00
+tx_100036,acc_3,-303,INR,Ola,Transport,2025-12-30 20:10:00
+tx_100037,acc_1,-2503,INR,BigBasket,Shopping,2025-12-30 10:05:00
+tx_100038,acc_2,50300,INR,Salary,Income,2025-12-30 12:40:00
+tx_100039,acc_3,-8003,INR,Rent,Housing,2025-12-30 16:55:00
+tx_100040,acc_1,-1203,INR,Electricity Bill,Utilities,2025-12-30 21:25:00
+tx_100041,acc_2,-1504,INR,Amazon,Shopping,2026-01-02 09:15:00
+tx_100042,acc_3,-2204,INR,Flipkart,Shopping,2026-01-02 11:30:00
+tx_100043,acc_1,-454,INR,Zomato,Food,2026-01-02 13:45:00
+tx_100044,acc_2,-604,INR,Swiggy,Food,2026-01-02 15:00:00
+tx_100045,acc_3,-354,INR,Uber,Transport,2026-01-02 18:20:00
+tx_100046,acc_1,-304,INR,Ola,Transport,2026-01-02 20:10:00
+tx_100047,acc_2,-2504,INR,BigBasket,Shopping,2026-01-02 10:05:00
+tx_100048,acc_3,50400,INR,Salary,Income,2026-01-02 12:40:00
+tx_100049,acc_1,-8004,INR,Rent,Housing,2026-01-02 16:55:00
+tx_100050,acc_2,-1204,INR,Electricity Bill,Utilities,2026-01-02 21:25:00
+tx_100051,acc_3,-1505,INR,Amazon,Shopping,2026-01-05 09:15:00
+tx_100052,acc_1,-2205,INR,Flipkart,Shopping,2026-01-05 11:30:00
+tx_100053,acc_2,-455,INR,Zomato,Food,2026-01-05 13:45:00
+tx_100054,acc_3,-605,INR,Swiggy,Food,2026-01-05 15:00:00
+tx_100055,acc_1,-355,INR,Uber,Transport,2026-01-05 18:20:00
+tx_100056,acc_2,-305,INR,Ola,Transport,2026-01-05 20:10:00
+tx_100057,acc_3,-2505,INR,BigBasket,Shopping,2026-01-05 10:05:00
+tx_100058,acc_1,50500,INR,Salary,Income,2026-01-05 12:40:00
+tx_100059,acc_2,-8005,INR,Rent,Housing,2026-01-05 16:55:00
+tx_100060,acc_3,-1205,INR,Electricity Bill,Utilities,2026-01-05 21:25:00
+tx_100061,acc_1,-1506,INR,Amazon,Shopping,2026-01-08 09:15:00
+tx_100062,acc_2,-2206,INR,Flipkart,Shopping,2026-01-08 11:30:00
+tx_100063,acc_3,-456,INR,Zomato,Food,2026-01-08 13:45:00
+tx_100064,acc_1,-606,INR,Swiggy,Food,2026-01-08 15:00:00
+tx_100065,acc_2,-356,INR,Uber,Transport,2026-01-08 18:20:00
+tx_100066,acc_3,-306,INR,Ola,Transport,2026-01-08 20:10:00
+tx_100067,acc_1,-2506,INR,BigBasket,Shopping,2026-01-08 10:05:00
+tx_100068,acc_2,50600,INR,Salary,Income,2026-01-08 12:40:00
+tx_100069,acc_3,-8006,INR,Rent,Housing,2026-01-08 16:55:00
+tx_100070,acc_1,-1206,INR,Electricity Bill,Utilities,2026-01-08 21:25:00
+tx_100071,acc_2,-1507,INR,Amazon,Shopping,2026-01-12 09:15:00
+tx_100072,acc_3,-2207,INR,Flipkart,Shopping,2026-01-12 11:30:00
+tx_100073,acc_1,-457,INR,Zomato,Food,2026-01-12 13:45:00
+tx_100074,acc_2,-607,INR,Swiggy,Food,2026-01-12 15:00:00
+tx_100075,acc_3,-357,INR,Uber,Transport,2026-01-12 18:20:00
+tx_100076,acc_1,-307,INR,Ola,Transport,2026-01-12 20:10:00
+tx_100077,acc_2,-2507,INR,BigBasket,Shopping,2026-01-12 10:05:00
+tx_100078,acc_3,50700,INR,Salary,Income,2026-01-12 12:40:00
+tx_100079,acc_1,-8007,INR,Rent,Housing,2026-01-12 16:55:00
+tx_100080,acc_2,-1207,INR,Electricity Bill,Utilities,2026-01-12 21:25:00
+tx_100081,acc_3,-1508,INR,Amazon,Shopping,2026-01-15 09:15:00
+tx_100082,acc_1,-2208,INR,Flipkart,Shopping,2026-01-15 11:30:00
+tx_100083,acc_2,-458,INR,Zomato,Food,2026-01-15 13:45:00
+tx_100084,acc_3,-608,INR,Swiggy,Food,2026-01-15 15:00:00
+tx_100085,acc_1,-358,INR,Uber,Transport,2026-01-15 18:20:00
+tx_100086,acc_2,-308,INR,Ola,Transport,2026-01-15 20:10:00
+tx_100087,acc_3,-2508,INR,BigBasket,Shopping,2026-01-15 10:05:00
+tx_100088,acc_1,50800,INR,Salary,Income,2026-01-15 12:40:00
+tx_100089,acc_2,-8008,INR,Rent,Housing,2026-01-15 16:55:00
+tx_100090,acc_3,-1208,INR,Electricity Bill,Utilities,2026-01-15 21:25:00
+tx_100091,acc_1,-1509,INR,Amazon,Shopping,2026-01-18 09:15:00
+tx_100092,acc_2,-2209,INR,Flipkart,Shopping,2026-01-18 11:30:00
+tx_100093,acc_3,-459,INR,Zomato,Food,2026-01-18 13:45:00
+tx_100094,acc_1,-609,INR,Swiggy,Food,2026-01-18 15:00:00
+tx_100095,acc_2,-359,INR,Uber,Transport,2026-01-18 18:20:00
+tx_100096,acc_3,-309,INR,Ola,Transport,2026-01-18 20:10:00
+tx_100097,acc_1,-2509,INR,BigBasket,Shopping,2026-01-18 10:05:00
+tx_100098,acc_2,50900,INR,Salary,Income,2026-01-18 12:40:00
+tx_100099,acc_3,-8009,INR,Rent,Housing,2026-01-18 16:55:00
+tx_100100,acc_1,-1209,INR,Electricity Bill,Utilities,2026-01-18 21:25:00
+tx_100101,acc_2,-1510,INR,Amazon,Shopping,2026-01-22 09:15:00
+tx_100102,acc_3,-2210,INR,Flipkart,Shopping,2026-01-22 11:30:00
+tx_100103,acc_1,-460,INR,Zomato,Food,2026-01-22 13:45:00
+tx_100104,acc_2,-610,INR,Swiggy,Food,2026-01-22 15:00:00
+tx_100105,acc_3,-360,INR,Uber,Transport,2026-01-22 18:20:00
+tx_100106,acc_1,-310,INR,Ola,Transport,2026-01-22 20:10:00
+tx_100107,acc_2,-2510,INR,BigBasket,Shopping,2026-01-22 10:05:00
+tx_100108,acc_3,51000,INR,Salary,Income,2026-01-22 12:40:00
+tx_100109,acc_1,-8010,INR,Rent,Housing,2026-01-22 16:55:00
+tx_100110,acc_2,-1210,INR,Electricity Bill,Utilities,2026-01-22 21:25:00
+tx_100111,acc_3,-1511,INR,Amazon,Shopping,2026-01-25 09:15:00
+tx_100112,acc_1,-2211,INR,Flipkart,Shopping,2026-01-25 11:30:00
+tx_100113,acc_2,-461,INR,Zomato,Food,2026-01-25 13:45:00
+tx_100114,acc_3,-611,INR,Swiggy,Food,2026-01-25 15:00:00
+tx_100115,acc_1,-361,INR,Uber,Transport,2026-01-25 18:20:00
+tx_100116,acc_2,-311,INR,Ola,Transport,2026-01-25 20:10:00
+tx_100117,acc_3,-2511,INR,BigBasket,Shopping,2026-01-25 10:05:00
+tx_100118,acc_1,51100,INR,Salary,Income,2026-01-25 12:40:00
+tx_100119,acc_2,-8011,INR,Rent,Housing,2026-01-25 16:55:00
+tx_100120,acc_3,-1211,INR,Electricity Bill,Utilities,2026-01-25 21:25:00
+tx_100121,acc_1,-1512,INR,Amazon,Shopping,2026-01-28 09:15:00
+tx_100122,acc_2,-2212,INR,Flipkart,Shopping,2026-01-28 11:30:00
+tx_100123,acc_3,-462,INR,Zomato,Food,2026-01-28 13:45:00
+tx_100124,acc_1,-612,INR,Swiggy,Food,2026-01-28 15:00:00
+tx_100125,acc_2,-362,INR,Uber,Transport,2026-01-28 18:20:00
+tx_100126,acc_3,-312,INR,Ola,Transport,2026-01-28 20:10:00
+tx_100127,acc_1,-2512,INR,BigBasket,Shopping,2026-01-28 10:05:00
+tx_100128,acc_2,51200,INR,Salary,Income,2026-01-28 12:40:00
+tx_100129,acc_3,-8012,INR,Rent,Housing,2026-01-28 16:55:00
+tx_100130,acc_1,-1212,INR,Electricity Bill,Utilities,2026-01-28 21:25:00
+tx_100131,acc_2,-1513,INR,Amazon,Shopping,2026-02-01 09:15:00
+tx_100132,acc_3,-2213,INR,Flipkart,Shopping,2026-02-01 11:30:00
+tx_100133,acc_1,-463,INR,Zomato,Food,2026-02-01 13:45:00
+tx_100134,acc_2,-613,INR,Swiggy,Food,2026-02-01 15:00:00
+tx_100135,acc_3,-363,INR,Uber,Transport,2026-02-01 18:20:00
+tx_100136,acc_1,-313,INR,Ola,Transport,2026-02-01 20:10:00
+tx_100137,acc_2,-2513,INR,BigBasket,Shopping,2026-02-01 10:05:00
+tx_100138,acc_3,51300,INR,Salary,Income,2026-02-01 12:40:00
+tx_100139,acc_1,-8013,INR,Rent,Housing,2026-02-01 16:55:00
+tx_100140,acc_2,-1213,INR,Electricity Bill,Utilities,2026-02-01 21:25:00
+tx_100141,acc_3,-1514,INR,Amazon,Shopping,2026-02-03 09:15:00
+tx_100142,acc_1,-2214,INR,Flipkart,Shopping,2026-02-03 11:30:00
+tx_100143,acc_2,-464,INR,Zomato,Food,2026-02-03 13:45:00
+tx_100144,acc_3,-614,INR,Swiggy,Food,2026-02-03 15:00:00
+tx_100145,acc_1,-364,INR,Uber,Transport,2026-02-03 18:20:00
+tx_100146,acc_2,-314,INR,Ola,Transport,2026-02-03 20:10:00
+tx_100147,acc_3,-2514,INR,BigBasket,Shopping,2026-02-03 10:05:00
+tx_100148,acc_1,51400,INR,Salary,Income,2026-02-03 12:40:00
+tx_100149,acc_2,-8014,INR,Rent,Housing,2026-02-03 16:55:00
+tx_100150,acc_3,-1214,INR,Electricity Bill,Utilities,2026-02-03 21:25:00
+tx_100151,acc_1,-1515,INR,Amazon,Shopping,2026-02-05 09:15:00
+tx_100152,acc_2,-2215,INR,Flipkart,Shopping,2026-02-05 11:30:00
+tx_100153,acc_3,-465,INR,Zomato,Food,2026-02-05 13:45:00
+tx_100154,acc_1,-615,INR,Swiggy,Food,2026-02-05 15:00:00
+tx_100155,acc_2,-365,INR,Uber,Transport,2026-02-05 18:20:00
+tx_100156,acc_3,-315,INR,Ola,Transport,2026-02-05 20:10:00
+tx_100157,acc_1,-2515,INR,BigBasket,Shopping,2026-02-05 10:05:00
+tx_100158,acc_2,51500,INR,Salary,Income,2026-02-05 12:40:00
+tx_100159,acc_3,-8015,INR,Rent,Housing,2026-02-05 16:55:00
+tx_100160,acc_1,-1215,INR,Electricity Bill,Utilities,2026-02-05 21:25:00
+tx_100161,acc_2,-1516,INR,Amazon,Shopping,2026-02-07 09:15:00
+tx_100162,acc_3,-2216,INR,Flipkart,Shopping,2026-02-07 11:30:00
+tx_100163,acc_1,-466,INR,Zomato,Food,2026-02-07 13:45:00
+tx_100164,acc_2,-616,INR,Swiggy,Food,2026-02-07 15:00:00
+tx_100165,acc_3,-366,INR,Uber,Transport,2026-02-07 18:20:00
+tx_100166,acc_1,-316,INR,Ola,Transport,2026-02-07 20:10:00
+tx_100167,acc_2,-2516,INR,BigBasket,Shopping,2026-02-07 10:05:00
+tx_100168,acc_3,51600,INR,Salary,Income,2026-02-07 12:40:00
+tx_100169,acc_1,-8016,INR,Rent,Housing,2026-02-07 16:55:00
+tx_100170,acc_2,-1216,INR,Electricity Bill,Utilities,2026-02-07 21:25:00
+tx_100171,acc_3,-1517,INR,Amazon,Shopping,2026-02-09 09:15:00
+tx_100172,acc_1,-2217,INR,Flipkart,Shopping,2026-02-09 11:30:00
+tx_100173,acc_2,-467,INR,Zomato,Food,2026-02-09 13:45:00
+tx_100174,acc_3,-617,INR,Swiggy,Food,2026-02-09 15:00:00
+tx_100175,acc_1,-367,INR,Uber,Transport,2026-02-09 18:20:00
+tx_100176,acc_2,-317,INR,Ola,Transport,2026-02-09 20:10:00
+tx_100177,acc_3,-2517,INR,BigBasket,Shopping,2026-02-09 10:05:00
+tx_100178,acc_1,51700,INR,Salary,Income,2026-02-09 12:40:00
+tx_100179,acc_2,-8017,INR,Rent,Housing,2026-02-09 16:55:00
+tx_100180,acc_3,-1217,INR,Electricity Bill,Utilities,2026-02-09 21:25:00
+tx_100181,acc_1,-1518,INR,Amazon,Shopping,2026-02-11 09:15:00
+tx_100182,acc_2,-2218,INR,Flipkart,Shopping,2026-02-11 11:30:00
+tx_100183,acc_3,-468,INR,Zomato,Food,2026-02-11 13:45:00
+tx_100184,acc_1,-618,INR,Swiggy,Food,2026-02-11 15:00:00
+tx_100185,acc_2,-368,INR,Uber,Transport,2026-02-11 18:20:00
+tx_100186,acc_3,-318,INR,Ola,Transport,2026-02-11 20:10:00
+tx_100187,acc_1,-2518,INR,BigBasket,Shopping,2026-02-11 10:05:00
+tx_100188,acc_2,51800,INR,Salary,Income,2026-02-11 12:40:00
+tx_100189,acc_3,-8018,INR,Rent,Housing,2026-02-11 16:55:00
+tx_100190,acc_1,-1218,INR,Electricity Bill,Utilities,2026-02-11 21:25:00
+tx_100191,acc_2,-1519,INR,Amazon,Shopping,2026-02-12 09:15:00
+tx_100192,acc_3,-2219,INR,Flipkart,Shopping,2026-02-12 11:30:00
+tx_100193,acc_1,-469,INR,Zomato,Food,2026-02-12 13:45:00
+tx_100194,acc_2,-619,INR,Swiggy,Food,2026-02-12 15:00:00
+tx_100195,acc_3,-369,INR,Uber,Transport,2026-02-12 18:20:00
+tx_100196,acc_1,-319,INR,Ola,Transport,2026-02-12 20:10:00
+tx_100197,acc_2,-2519,INR,BigBasket,Shopping,2026-02-12 10:05:00
+tx_100198,acc_3,51900,INR,Salary,Income,2026-02-12 12:40:00
+tx_100199,acc_1,-8019,INR,Rent,Housing,2026-02-12 16:55:00
+tx_100200,acc_2,-1219,INR,Electricity Bill,Utilities,2026-02-12 21:25:00

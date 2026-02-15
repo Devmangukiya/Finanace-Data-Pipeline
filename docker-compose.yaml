@@ -1,0 +1,29 @@
+version: "3.9"
+
+services:
+
+  postgres:
+    image: postgres:15
+    container_name: finance_postgres
+    environment:
+      POSTGRES_DB: finance
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5432:5432"
+
+  mock_api:
+    build: ./mock_api
+    container_name: finance_mock_api
+    ports:
+      - "8000:8000"
+
+  pipeline:
+    build: .
+    container_name: finance_pipeline
+    depends_on:
+      - postgres
+      - mock_api
+    env_file:
+      - .env
+    command: python -m app.main

@@ -1,0 +1,50 @@
+# -----------------------
+# Core HTTP & API
+# -----------------------
+requests==2.31.0
+
+# -----------------------
+# Database
+# -----------------------
+psycopg2-binary==2.9.9      # PostgreSQL driver
+duckdb==0.10.2             # Optional: if using DuckDB
+
+# -----------------------
+# Environment & Config
+# -----------------------
+python-dotenv==1.0.1
+
+# -----------------------
+# Data Handling
+# -----------------------
+pandas==2.2.2              # For CSV ingestion & transformations
+
+# -----------------------
+# Scheduling (Choose One)
+# -----------------------
+apache-airflow==2.9.1      # If using Airflow (heavy)
+# prefect==2.16.0          # Alternative lightweight scheduler
+
+# -----------------------
+# Retry & Resilience (Optional but Recommended)
+# -----------------------
+tenacity==8.2.3
+
+# -----------------------
+# Logging (Structured Logging)
+# -----------------------
+python-json-logger==2.0.7
+
+# -----------------------
+# Testing (CI/CD)
+# -----------------------
+pytest==8.2.2
+pytest-mock==3.14.0
+
+# -----------------------
+# AWS Deployment (If deploying to AWS)
+# -----------------------
+boto3==1.34.122
+
+fastapi
+uvicorn

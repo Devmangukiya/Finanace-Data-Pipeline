@@ -1,0 +1,8 @@
+pip freeze > requirements.txt
+Now versions are locked for CI and Docker..
+
+
+cd mock_api
+uvicorn main:app --reload
+
+python -m app.main
